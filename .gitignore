@@ -1,2 +1,48 @@
-*__pycache__/*
-venv/*
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Qt generated UI/resource code
+ui_*.py
+*_rc.py
+*.qmlc
+
+# Model weights (large binaries)
+*.pt
+*.onnx
+*.engine
+
+# Captured / generated run data and per-machine config
+# (main.py and Mocap.py create this directory at startup)
+outputs/
+
+# Logs and local config
+*.log
+.env
+.env.local
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
