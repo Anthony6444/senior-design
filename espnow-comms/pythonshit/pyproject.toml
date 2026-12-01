@@ -1,0 +1,23 @@
+[project]
+name = "pythonshit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Anthony A", email = "anthony@aglieco.org" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "numpy>=2.5.4",
+    "pyopengl>=3.1.10",
+    "pyqtgraph>=0.14.0",
+    "pyserial>=3.5",
+    "pyside6>=6.12.0",
+]
+
+[project.scripts]
+pythonshit = "pythonshit:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
